@@ -12,6 +12,11 @@
 # AGCTTTTCATTCTGACTGCAACGGGCAATATGTCTCTGTGTGGATTAAAAAAAGAGTGTCTGATAGCAGC
 # Sample Output
 # 20 12 17 21
+
+# importance:  Counting the occurrence of Adenine (A), Guanine (G), Cytosine (C), and Thymine (T) in a DNA sequence is fundamental to molecular biology. 
+# It allows scientists to determine structural stability, optimize laboratory experiments like PCR, 
+# and understand the evolutionary history and gene density of an organism
+
 import sys
 
 
