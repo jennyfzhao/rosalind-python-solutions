@@ -27,7 +27,6 @@ def count_dna_nucleotides(dna_string):
     count_T = dna_string.count('T')
     return count_A, count_C, count_G, count_T
 
-
 def main():
     if len(sys.argv) != 2:
         print('Usage: python 2026-06-03-DNA-Counting_DNA_Nucleotides.py <input_file>')
