@@ -1,36 +1,48 @@
-# Rosalind Python Solutions
+# Rosalind Bioinformatics Problems 01–10
 
-Python solutions to ten introductory bioinformatics problems from [Rosalind](https://rosalind.info/), covering sequence processing, recurrence relations, probability, and sequence profiles.
+Ten Python solutions demonstrating sequence manipulation, FASTA parsing, recurrence relations, Mendelian probability, and position-based sequence analysis.
 
-## Solutions
+I implemented these solutions using Python's standard library. The [notebook](problems_01_to_10.ipynb) presents each approach alongside its code and saved output. Inputs are numbered to match their problem sections and stored once in [data/](data/).
 
-| Problem | Implementation |
-| --- | --- |
-| DNA — Counting DNA Nucleotides | Python script, reused in the notebook |
-| RNA — Transcribing DNA into RNA | Python script, reused in the notebook |
-| REVC — Complementing a Strand of DNA | Notebook |
-| FIB — Rabbits and Recurrence Relations | Notebook |
-| GC — Computing GC Content | Notebook |
-| HAMM — Counting Point Mutations | Notebook |
-| IPRB — Mendel's First Law | Notebook |
-| PROT — Translating RNA into Protein | Notebook |
-| SUBS — Finding a Motif in DNA | Notebook |
-| CONS — Consensus and Profile | Notebook |
+## Problems and skills
 
-Open [the solutions notebook](rosalind_extra_credit_jennyfz.ipynb) for the code, saved outputs, and Rosalind completion screenshot. Each input file is stored once in [data/](data/). The notebook reuses the existing DNA and RNA functions to avoid duplicate implementations.
+| Problem | Rosalind ID | Topic | Approach |
+| --- | --- | --- | --- |
+| 01 | DNA | Nucleotide composition | Count A, C, G, and T |
+| 02 | RNA | DNA transcription | Replace T with U |
+| 03 | REVC | Reverse complement | Reverse traversal and base mapping |
+| 04 | FIB | Population recurrence | Iterative recurrence calculation |
+| 05 | GC | FASTA and GC content | Parse records and compare GC percentages |
+| 06 | HAMM | Hamming distance | Compare equal-length sequences |
+| 07 | IPRB | Mendelian inheritance | Calculate offspring probabilities |
+| 08 | PROT | RNA translation | Map codons and stop at a termination codon |
+| 09 | SUBS | Motif search | Find overlapping matches with 1-based positions |
+| 10 | CONS | Consensus and profile | Build position-specific nucleotide counts |
+
+## Organization
+
+- `problems_01_to_10.ipynb` contains the ten problem sections, approaches, outputs, and completion record.
+- `problem_01_dna.py` and `problem_02_rna.py` provide reusable functions and command-line entry points for the first two problems. The notebook calls these implementations.
+- `data/problem_01_dna.txt` through `data/problem_10_cons.txt` contain the corresponding inputs.
 
 ## Run
 
-Start Jupyter from the repository root and run the notebook cells in order. The solutions use Python's standard library.
+Use Python 3. Start Jupyter from the repository root and run the notebook cells in order.
 
 ```bash
+git clone https://github.com/jennyfzhao/rosalind-python-solutions.git
+cd rosalind-python-solutions
 python -m pip install notebook
-jupyter notebook rosalind_extra_credit_jennyfz.ipynb
+jupyter notebook problems_01_to_10.ipynb
 ```
 
-The original DNA and RNA scripts also accept an input filename.
+The first two solutions also run from the command line.
 
 ```bash
-python 2026-06-03-DNA-Counting_DNA_Nucleotides.py data/rosalind_dna.txt
-python 2026-06-03-RNA-Transcribing_DNA_to_RNA.py data/rosalind_rna.txt
+python problem_01_dna.py data/problem_01_dna.txt
+python problem_02_rna.py data/problem_02_rna.txt
 ```
+
+All ten notebook solutions were executed against the included datasets and matched the uploaded output records. The solutions assume the input formats specified by their Rosalind problem statements, including equal-length strings for Hamming distance and aligned FASTA sequences for the consensus problem.
+
+Problem statements and datasets are from [Rosalind](https://rosalind.info/).
