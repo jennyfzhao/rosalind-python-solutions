@@ -19,7 +19,6 @@ htmlcov/
 .vscode/
 
 # Local scratch/input-output files
-data/
 inputs/
 outputs/
 *.tmp
